@@ -135,8 +135,8 @@ modules:
     buildsystem: simple
     sources:
       - type: archive
-        url: https://github.com/ilya-zlobintsev/LACT/archive/refs/tags/v0.10.1.tar.gz
-        sha256: cbbbd0336fb65ce539ea29d99fe2e38f7c82de08c07d26dfab355735a88d853c
+        url: https://github.com/ilya-zlobintsev/LACT/archive/refs/tags/v0.10.2.tar.gz
+        sha256: 42f25c62e78d68437757c7e4df62e146abbaa5587fdfb92c8207cd9f43461f76
         x-checker-data:
           type: anitya
           project-id: 372202
@@ -144,6 +144,10 @@ modules:
           is-main-source: true
       - type: patch
         path: dont-show-version-mismatch.patch
+      - type: patch
+        path: fix-profile-watcher-cleanup.patch
+      - type: patch
+        path: use-released-libdisplay-info.patch
       - generated-sources.json
 
     build-options:
@@ -152,7 +156,7 @@ modules:
       env:
         CARGO_HOME: /run/build/lact/cargo
         PREFIX: /app
-        VERGEN_GIT_SHA: b65ae69
+        VERGEN_GIT_SHA: afacfe0
     build-commands:
       - cargo --offline fetch --manifest-path Cargo.toml
       - cargo --offline build -p lact --release
