@@ -30,8 +30,8 @@ modules:
       - -DBUILD_VULKANINFO=ON
     sources:
       - type: archive
-        url: https://github.com/KhronosGroup/Vulkan-Tools/archive/v1.4.361/Vulkan-Tools-1.4.361.tar.gz
-        sha256: 76b6e50b5f2c5eaa653d92fb34491a2ecc30d892d6906277c2cbfc0c4f51a505
+        url: https://github.com/KhronosGroup/Vulkan-Tools/archive/v1.4.372/Vulkan-Tools-1.4.372.tar.gz
+        sha256: fdd5cf60b773937a0cbcfae410b1a5ea5644ee8f0046ff4d453e3624d3e8b54b
         x-checker-data:
           type: anitya
           project-id: 242111
@@ -43,8 +43,8 @@ modules:
           - -DVOLK_INSTALL=ON
         sources:
           - type: archive
-            url: https://github.com/zeux/volk/archive/vulkan-sdk-1.4.357.0.tar.gz
-            sha256: 6400c7b23e24d17e4f04bac49b55b06c4e87677d33398e90344743ec73560ca6
+            url: https://github.com/zeux/volk/archive/vulkan-sdk-1.4.370.0.tar.gz
+            sha256: 95a1baa6c87a59da748f16a8aa96e44e6b2a5ae37d5e4969d6a00f39a0024292
             x-checker-data:
               type: anitya
               project-id: 370476
@@ -54,8 +54,8 @@ modules:
             buildsystem: cmake-ninja
             sources:
               - type: archive
-                url: https://github.com/KhronosGroup/Vulkan-Headers/archive/v1.4.361/Vulkan-Headers-v1.4.361.tar.gz
-                sha256: dbcb3607bd4e2aee006bb92c056453ca4ed2c32fa19d1acd36448618e5516224
+                url: https://github.com/KhronosGroup/Vulkan-Headers/archive/v1.4.372/Vulkan-Headers-v1.4.372.tar.gz
+                sha256: 836b7b577972bbc7b263a0f42471dae3763f73b1c9936c07995abf53daaaa182
                 x-checker-data:
                   type: anitya
                   project-id: 88835
@@ -70,8 +70,8 @@ modules:
       - chmod 755 $FLATPAK_DEST/bin/clinfo
     sources:
       - type: archive
-        url: https://github.com/Oblomov/clinfo/archive/3.0.25.02.14/clinfo-3.0.25.02.14.tar.gz
-        sha256: 48b77dc33315e6f760791a2984f98ea4bff28504ff37d460d8291585f49fcd3a
+        url: https://github.com/Oblomov/clinfo/archive/3.1.26.09.26/clinfo-3.1.26.09.26.tar.gz
+        sha256: e944132329c6613b686ba0fcd373b15ebb553c367a01a734af8519ddb095c01f
         x-checker-data:
           type: anitya
           project-id: 10503
@@ -114,8 +114,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/vcrhonek/hwdata.git
-        tag: v0.410
-        commit: 8bb6c48dc2e683777e625d1c9ef02c1b25b741cd
+        tag: v0.414
+        commit: bd71208464bc968670687bfd0fa1b70eaa833dae
         x-checker-data:
           type: git
 
@@ -123,8 +123,8 @@ modules:
     buildsystem: meson
     sources:
       - type: archive
-        url: https://gitlab.freedesktop.org/emersion/libdisplay-info/-/archive/0.3.0/libdisplay-info-0.3.0.tar.gz
-        sha256: 2b467e3336aec63819d6aca28d7310d3dc7415b2b3a3c3a5aec9d3727053c078
+        url: https://gitlab.freedesktop.org/emersion/libdisplay-info/-/archive/0.4.0/libdisplay-info-0.4.0.tar.gz
+        sha256: 787b58aec473830b0030251ba2b880560b4b3853dc5d6961a6e9701abae29b55
         x-checker-data:
           type: anitya
           project-id: 326668
